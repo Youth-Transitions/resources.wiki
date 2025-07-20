@@ -1,6 +1,6 @@
 # Longitudinal Education Outcomes
 
-This user guide presents guidance on preparing data from the Longitudinal Education Outcomes (LEO) database to study the post-16 activities of young people. It is designed to accompany the [user guide for LEO](https://khub.net/group/longitudinal-education-outcomes-via-ons-srs-research-community), which can be accessed by becoming a member of the LEO research community.
+The [user guide](https://github.com/Youth-Transitions/resources/wiki/User-Guide.md) presents guidance on preparing data from the Longitudinal Education Outcomes (LEO) database to study the post-16 activities of young people. It is designed to accompany the [user guide for LEO](https://khub.net/group/longitudinal-education-outcomes-via-ons-srs-research-community), which can be accessed by becoming a member of the LEO research community.
 
 ## Component datasets
 
@@ -16,4 +16,4 @@ Tracking the activities of young people at age 16 and beyond in LEO involves wor
 
 ## Scripts
 
-Alongside the guide, we present exemplar SQL scripts. The scripts have been developed on projects we have carried out using LEO iteration 2. As each LEO project uses a specific subset of variables, you might need to amend the scripts to add additional variables or remove those that your project doesn't have access to. This will be the case with sensitive data items that have to be requested (e.g. ethnic background in School Census).
+Alongside the guide, we present exemplar SQL [scripts](https://github.com/Youth-Transitions/resources/tree/main/scripts). The scripts have been developed on projects we have carried out using LEO iteration 2. As each LEO project uses a specific subset of variables, you might need to amend the scripts to add additional variables or remove those that your project doesn't have access to. This will be the case with sensitive data items that have to be requested (e.g. ethnic background in School Census).
