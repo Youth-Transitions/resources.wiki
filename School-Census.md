@@ -15,7 +15,7 @@ You may need to adapt this script depending on which data items you have access 
 
 ## Example uses
 
-We subsequently use this table for three main purposes:
+We use the data provided in School Census for three main purposes:
 
 - To select cohorts to study
 - To create school history measures (e.g. age first observed with special educational needs (SEN), % of terms eligible for free school meals)
