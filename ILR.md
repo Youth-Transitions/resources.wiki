@@ -28,4 +28,4 @@ We tend to work with a subset of the variables provided in ILR. These have tende
 
 Our main use of ILR has typically been to track post-16 education and training in the FE sector. A combination of [PLAMS](https://github.com/Youth-Transitions/resources/wiki/PLAMS) and [School Census](https://github.com/Youth-Transitions/resources/wiki/School-Census) can be used to do similar for the school sector. 
 
-It can also be used alongside HESA data to track post-19 education and training.
+It can also be used alongside [HESA](https://github.com/Youth-Transitions/resources/wiki/HESA) data to track post-19 education and training.
