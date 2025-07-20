@@ -2,7 +2,7 @@
 
 The [user guide](https://github.com/Youth-Transitions/resources/wiki/User-Guide.md) presents guidance on preparing data from the Longitudinal Education Outcomes (LEO) database to study the post-16 activities of young people. It is designed to accompany the [user guide for LEO](https://khub.net/group/longitudinal-education-outcomes-via-ons-srs-research-community), which can be accessed by becoming a member of the LEO research community.
 
-## Component datasets
+## LEO component datasets
 
 Tracking the activities of young people at age 16 and beyond in LEO involves working with several component datasets:
 
