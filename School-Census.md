@@ -1,11 +1,13 @@
 ## Background
 
-In LEO, School Census is provided as a series of tables, one table per term per year. Prior to 2006, School Census was known as PLASC (Pupil Level Annual School Census) and collected annually.
+**School Census** is a termly collection of data about pupils in maintained education in England and Wales. Prior to 2006, School Census was known as PLASC (Pupil Level Annual School Census) and collected annually.
 
-In addition to School Census, you may also have:
+In LEO, School Census is provided as a series of views, one for each termly or annual census, and covers only schools in England.
 
-- PRU Census, which provided details of pupils on roll in Pupil Referral Units (PRUs) between 2010 and 2013, after which PRUs were included in School Census.
-- Alternative Provision (AP) Census, which provides details of pupils who are funded by local authorities but who are educated outside the state-funded school (mainstream, special, AP) sector.
+In addition to the main School Census, you may also have (one view for each):
+
+- **PRU Census**, which provided details of pupils on roll in Pupil Referral Units (PRUs) between 2010 and 2013, after which PRUs were included in School Census.
+- **Alternative Provision (AP) Census**, which provides details of pupils who are funded by local authorities but who are educated outside the state-funded school (mainstream, special, AP) sector.
 
 ## Example handling
 
