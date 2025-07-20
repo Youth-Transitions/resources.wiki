@@ -5,8 +5,8 @@
   - [Prerequisites](https://github.com/Youth-Transitions/resources/wiki/User-Guide.md#prerequisites)
   - [Applying to use LEO](https://github.com/Youth-Transitions/resources/wiki/User-Guide.md#applying-to-use-leo)
   - [General hints and tips](https://github.com/Youth-Transitions/resources/wiki/User-Guide.md#general-hints-and-tips)
-  - [Limitations](https://github.com/Youth-Transitions/resources/wiki/User-Guide.md#limitations)
   - [Working in SQL Server](https://github.com/Youth-Transitions/resources/wiki/User-Guide.md#working-in-sql-server)
+  - [Limitations](https://github.com/Youth-Transitions/resources/wiki/User-Guide.md#limitations)
 - source datasets
   - [School Census](https://github.com/Youth-Transitions/resources/wiki/School-Census.md)
   - Post-16 Learning Aims ([PLAMS](https://github.com/Youth-Transitions/resources/wiki/PLAMS.md))
