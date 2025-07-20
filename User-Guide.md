@@ -10,6 +10,8 @@ We have also provided some exemplar [scripts](https://github.com/Youth-Transitio
 
 To apply to use LEO, or to work on a LEO project led by someone else, you must [become an ONS accredited researcher](https://www.ons.gov.uk/aboutus/whatwedo/statistics/requestingstatistics/secureresearchservice/becomeanaccreditedresearcher).
 
+Access to LEO is provided through the SRS environment, which can only be accessed from approved sites within the UK. If your organisation is not already approved, you will either need to gain an Approved Organisational Connectivity (AOC) agreement or use the secure facilities provided by ONS. Information on all these options is available [here](https://www.ons.gov.uk/aboutus/whatwedo/statistics/requestingstatistics/secureresearchservice/accessthedatasecurely). Note that home access is not available for LEO.
+
 ## Applying to use LEO
 
 Accredited researchers can apply to use LEO from the ONS Project Accreditation Service for SRS (PASS). For information and guidance, see the page on [applying to access the LEO dataset](https://www.gov.uk/guidance/apply-to-access-the-longitudinal-education-outcomes-leo-dataset).
