@@ -13,7 +13,7 @@
   - Individualised Learner Record ([ILR](https://github.com/Youth-Transitions/resources/wiki/ILR))
   - Higher Education Statistics Agency ([HESA](https://github.com/Youth-Transitions/resources/wiki/HESA)) data
   - National Client Caseload Information System ([NCCIS](https://github.com/Youth-Transitions/resources/wiki/NCCIS)) data
-  - [Employment](https://github.com/Youth-Transitions/resources/wiki/Employment) and [Earnings](https://github.com/resource/wiki/Earnings) data
+  - [Employment](https://github.com/Youth-Transitions/resources/wiki/Employment) data
   - [Benefits](https://github.com/Youth-Transitions/resources/wiki/Benefits) data
 - derived datasets
   - [Activity](https://github.com/Youth-Transitions/resources/wiki/Actvity)
