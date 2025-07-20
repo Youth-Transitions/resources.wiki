@@ -1,22 +1,22 @@
 **Table of Contents**
 
 - [Home](https://github.com/Youth-Transitions/resources/wiki)
-- [user guide](https://github.com/Youth-Transitions/resources/wiki/User-Guide.md#introduction)
-  - [Prerequisites](https://github.com/Youth-Transitions/resources/wiki/User-Guide.md#prerequisites)
-  - [Applying to use LEO](https://github.com/Youth-Transitions/resources/wiki/User-Guide.md#applying-to-use-leo)
-  - [General hints and tips](https://github.com/Youth-Transitions/resources/wiki/User-Guide.md#general-hints-and-tips)
-  - [Working in SQL Server](https://github.com/Youth-Transitions/resources/wiki/User-Guide.md#working-in-sql-server)
-  - [Limitations](https://github.com/Youth-Transitions/resources/wiki/User-Guide.md#limitations)
+- [user guide](https://github.com/Youth-Transitions/resources/wiki/User-Guide#introduction)
+  - [Prerequisites](https://github.com/Youth-Transitions/resources/wiki/User-Guide#prerequisites)
+  - [Applying to use LEO](https://github.com/Youth-Transitions/resources/wiki/User-Guide#applying-to-use-leo)
+  - [General hints and tips](https://github.com/Youth-Transitions/resources/wiki/User-Guide#general-hints-and-tips)
+  - [Working in SQL Server](https://github.com/Youth-Transitions/resources/wiki/User-Guide#working-in-sql-server)
+  - [Limitations](https://github.com/Youth-Transitions/resources/wiki/User-Guide#limitations)
 - source datasets
-  - [School Census](https://github.com/Youth-Transitions/resources/wiki/School-Census.md)
-  - Post-16 Learning Aims ([PLAMS](https://github.com/Youth-Transitions/resources/wiki/PLAMS.md))
-  - Individual Learner Record ([ILR](https://github.com/Youth-Transitions/resources/wiki/ILR.md))
-  - Higher Education Statistics Agency ([HESA](https://github.com/Youth-Transitions/resources/wiki/HESA.md)) data
-  - National Client Caseload Information System ([NCCIS](https://github.com/Youth-Transitions/resources/wiki/NCCIS.md)) data
-  - [Employment](https://github.com/Youth-Transitions/resources/wiki/Employment.md) and [Earnings](https://github.com/resource/wiki/Earnings.md) data
-  - [Benefits](https://github.com/Youth-Transitions/resources/wiki/Benefits.md) data
+  - [School Census](https://github.com/Youth-Transitions/resources/wiki/School-Census)
+  - Post-16 Learning Aims ([PLAMS](https://github.com/Youth-Transitions/resources/wiki/PLAMS))
+  - Individual Learner Record ([ILR](https://github.com/Youth-Transitions/resources/wiki/ILR))
+  - Higher Education Statistics Agency ([HESA](https://github.com/Youth-Transitions/resources/wiki/HESA)) data
+  - National Client Caseload Information System ([NCCIS](https://github.com/Youth-Transitions/resources/wiki/NCCIS)) data
+  - [Employment](https://github.com/Youth-Transitions/resources/wiki/Employment) and [Earnings](https://github.com/resource/wiki/Earnings) data
+  - [Benefits](https://github.com/Youth-Transitions/resources/wiki/Benefits) data
 - derived datasets
-  - [Activity](https://github.com/Youth-Transitions/resources/wiki/Actvity.md)
-  - [Metrics](https://github.com/Youth-Transitions/resources/wiki/Metrics.md)
-  - [Pathways](https://github.com/Youth-Transitions/resources/wiki/Pathways.md)
-- [technical datasets](https://github.com/Youth-Transitions/resources/wiki/Technical-Datasets.md)
+  - [Activity](https://github.com/Youth-Transitions/resources/wiki/Actvity)
+  - [Metrics](https://github.com/Youth-Transitions/resources/wiki/Metrics)
+  - [Pathways](https://github.com/Youth-Transitions/resources/wiki/Pathways)
+- [technical datasets](https://github.com/Youth-Transitions/resources/wiki/Technical-Datasets)
