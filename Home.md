@@ -6,13 +6,13 @@ The [user guide](https://github.com/Youth-Transitions/resources/wiki/User-Guide)
 
 Tracking the activities of young people at age 16 and beyond in LEO involves working with several component datasets:
 
-- [School Census](https://github.com/Youth-Transitions/resources/wiki/datasets/School-Census) provides details of enrolments in state-funded schools.
-- [PLAMS](https://github.com/Youth-Transitions/resources/wiki/datasets/PLAMS) provides details of the post-16 qualifications being studied by students enrolled in state-funded mainstream schools (does not cover special schools).
-- [ILR](https://github.com/Youth-Transitions/resources/wiki/datasets/ILR) provides details of enrolments and qualifications being studied by students enrolled in further education providers (e.g. Colleges and work-based learning providers), including higher level technical qualifications.
-- [HESA](https://github.com/Youth-Transitions/resources/wiki/datasets/HESA) provides details of enrolments and qualifications being studied by students enrolled in higher education institutions including qualifications at level 3 and below being studied in HEIs.
-- [NCCIS](https://github.com/Youth-Transitions/resources/wiki/datasets/NCCIS) provides information on the post-16 activities being undertaken by young people and recorded by local authorities, including details of individuals known to be not in education, employment and training (NEET) by local authorities.
-- [Employment](https://github.com/Youth-Transitions/resources/wiki/datasets/Employment) provides dates of spells in employment.
-- [Benefits](https://github.com/Youth-Transitions/resources/wiki/datasets/Benefits) provides dates during which state benefits were received. Can be used to identify individuals who were active in the labour market but unemployed.
+- [School Census](https://github.com/Youth-Transitions/resources/wiki/School-Census) provides details of enrolments in state-funded schools.
+- [PLAMS](https://github.com/Youth-Transitions/resources/wiki/PLAMS) provides details of the post-16 qualifications being studied by students enrolled in state-funded mainstream schools (does not cover special schools).
+- [ILR](https://github.com/Youth-Transitions/resources/wiki/ILR) provides details of enrolments and qualifications being studied by students enrolled in further education providers (e.g. Colleges and work-based learning providers), including higher level technical qualifications.
+- [HESA](https://github.com/Youth-Transitions/resources/wiki/HESA) provides details of enrolments and qualifications being studied by students enrolled in higher education institutions including qualifications at level 3 and below being studied in HEIs.
+- [NCCIS](https://github.com/Youth-Transitions/resources/wiki/NCCIS) provides information on the post-16 activities being undertaken by young people and recorded by local authorities, including details of individuals known to be not in education, employment and training (NEET) by local authorities.
+- [Employment](https://github.com/Youth-Transitions/resources/wiki/Employment) provides dates of spells in employment.
+- [Benefits](https://github.com/Youth-Transitions/resources/wiki/Benefits) provides dates during which state benefits were received. Can be used to identify individuals who were active in the labour market but unemployed.
 
 ## Scripts
 
