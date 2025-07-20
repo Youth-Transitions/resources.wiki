@@ -9,7 +9,7 @@ In addition to School Census, you may also have:
 
 ## Example handling
 
-Since using the School Census data for any longitudinal analysis would involve a large number of source tables, we typically load all the School Census tables we will be using for a LEO project (plus PRU Census and AP Census tables) into a single table, using the [fft_census_details.sql](https://github.com/Youth-Transitions/resources/blob/scripts/fft.census_details.sql) script.
+Since using the School Census data for any longitudinal analysis would involve a large number of source tables, we typically load all the School Census tables we will be using for a LEO project (plus PRU Census and AP Census tables) into a single table, using the [fft.census_details.sql](https://github.com/Youth-Transitions/resources/blob/scripts/fft.census_details.sql) script.
 
 You may need to adapt this script depending on which data items you have access to for your project.
 
