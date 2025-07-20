@@ -10,7 +10,7 @@
 - source datasets
   - [School Census](https://github.com/Youth-Transitions/resources/wiki/School-Census)
   - Post-16 Learning Aims ([PLAMS](https://github.com/Youth-Transitions/resources/wiki/PLAMS))
-  - Individual Learner Record ([ILR](https://github.com/Youth-Transitions/resources/wiki/ILR))
+  - Individualised Learner Record ([ILR](https://github.com/Youth-Transitions/resources/wiki/ILR))
   - Higher Education Statistics Agency ([HESA](https://github.com/Youth-Transitions/resources/wiki/HESA)) data
   - National Client Caseload Information System ([NCCIS](https://github.com/Youth-Transitions/resources/wiki/NCCIS)) data
   - [Employment](https://github.com/Youth-Transitions/resources/wiki/Employment) and [Earnings](https://github.com/resource/wiki/Earnings) data
