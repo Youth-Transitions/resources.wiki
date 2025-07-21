@@ -15,6 +15,7 @@
   - National Client Caseload Information System ([NCCIS](https://github.com/Youth-Transitions/resources/wiki/NCCIS)) data
   - [Employment](https://github.com/Youth-Transitions/resources/wiki/Employment) data
   - [Benefits](https://github.com/Youth-Transitions/resources/wiki/Benefits) data
+  - [YPMAD](https://github.com/Youth-Transitions/resources/wiki/YPMAD) data
 - derived datasets
   - [Activity](https://github.com/Youth-Transitions/resources/wiki/Actvity)
   - [Metrics](https://github.com/Youth-Transitions/resources/wiki/Metrics)
