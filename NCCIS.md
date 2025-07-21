@@ -35,4 +35,4 @@ We also collapse the detailed activity codes provided in NCCIS into a classifica
 - NEET and not economically active (young carers, pregnancy, etc.)
 - self-employed
 
-> to add: discussion of person resolution
+In some cases an individual may have multiple activities recorded for the same month (e.g. when data is supplied by two different local authorities). In these cases, if the same broad activity (from the list above) is recorded then we include that activity. However, when different activities are recorded we ignore those records. We make an exception in the case of custody where we assume an individual to be in custody if at least one record indicates this.
