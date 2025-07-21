@@ -31,7 +31,7 @@ We also collapse the detailed activity codes provided in NCCIS into a classifica
 - in education
 - in employment
 - in training
-- NEET (not in education, employment or training), but economically active (looking ofr work, volunteer work, etc.)
+- NEET (not in education, employment or training), but economically active (looking for work, volunteer work, etc.)
 - NEET and not economically active (young carers, pregnancy, etc.)
 - self-employed
 
