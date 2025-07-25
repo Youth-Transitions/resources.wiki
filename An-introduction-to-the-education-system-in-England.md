@@ -63,7 +63,7 @@ Most state-funded schools are mixed sex, but some are single sex. Independent sc
 Faith schools / non-faith schools
 A minority of state-funded schools are affiliated with a specific religion. These schools follow the national curriculum but can choose what they teach in religious studies. 
 
-##Phases of education
+## Phases of education
 Typically, school education is divided into three phases: primary (Early Years, KS1-2), secondary (KS3-4) and post-16 (KS5).  Often, pupils attend a different school during each phase, but some schools cover more than one phase, or just part of a phase.
 
 The table show below shows the number of open schools by the age range of their pupils as at January 2024.
