@@ -7,6 +7,7 @@
   - [General hints and tips](https://github.com/Youth-Transitions/resources/wiki/User-Guide#general-hints-and-tips)
   - [Working in SQL Server](https://github.com/Youth-Transitions/resources/wiki/User-Guide#working-in-sql-server)
   - [Limitations](https://github.com/Youth-Transitions/resources/wiki/User-Guide#limitations)
+  - [An introduction to the education system in England](https://github.com/Youth-Transitions/resources/wiki/system)
 - source datasets
   - [School Census](https://github.com/Youth-Transitions/resources/wiki/School-Census)
   - Post-16 Learning Aims ([PLAMS](https://github.com/Youth-Transitions/resources/wiki/PLAMS))
@@ -21,4 +22,3 @@
   - [Metrics](https://github.com/Youth-Transitions/resources/wiki/Metrics)
   - [Pathways](https://github.com/Youth-Transitions/resources/wiki/Pathways)
 - [technical datasets](https://github.com/Youth-Transitions/resources/wiki/Technical-Datasets)
-- [An introduction to the education system in England](https://github.com/Youth-Transitions/resources/wiki/system)
