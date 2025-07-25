@@ -10,4 +10,4 @@ Unlike other education datasets in LEO, HESA includes data relating to all provi
 
 The example script uses fields related to the qualifications for which students are enrolled (and also those which they achieve), including dates, subjects, and mode of study.
 
-We do not include any data relating to pupil characteristics although these are available (on request) to researchers working with LEO. This includes parental education and socio-economic classification.
+We do not include any data relating to pupil characteristics although these are available (on request) to researchers working with LEO. This includes, for example, parental education and socio-economic classification.
