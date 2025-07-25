@@ -21,3 +21,4 @@
   - [Metrics](https://github.com/Youth-Transitions/resources/wiki/Metrics)
   - [Pathways](https://github.com/Youth-Transitions/resources/wiki/Pathways)
 - [technical datasets](https://github.com/Youth-Transitions/resources/wiki/Technical-Datasets)
+- [An introduction to the education system in England](https://github.com/Youth-Transitions/resources/wiki/system)
