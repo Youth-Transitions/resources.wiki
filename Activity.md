@@ -31,5 +31,5 @@ To complete this process successfully, the source data relating to those activit
 - [Benefits](https://github.com/Youth-Transitions/resources/wiki/Benefits)
   - the [fft.benefits](https://github.com/Youth-Transitions/resources/blob/main/scripts/fft.benefits.sql) table
 - [Nccis Spells](https://github.com/Youth-Transitions/resources/wiki/nccis_spells)
-  - the [fft.benefits](https://github.com/Youth-Transitions/resources/blob/main/scripts/fft.nccis_spells.sql) table
+  - the [fft.nccis_spells](https://github.com/Youth-Transitions/resources/blob/main/scripts/fft.nccis_spells.sql) table
 
