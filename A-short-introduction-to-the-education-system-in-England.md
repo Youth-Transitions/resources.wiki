@@ -12,13 +12,16 @@ Pupils who do not attend state-funded mainstream schools include those attending
 At age 16-18, young people have the option of continuing with their education by completing Key Stage 5 in a school or college environment, taking an apprenticeship, or combining education and employment.
 
 The table below shows how Key Stages relate to year groups and pupil age.
-[TAB 1 HERE]
+
+![benefits.png](https://github.com/Youth-Transitions/resources/blob/main/images/benefits.PNG)
 
 ## National assessments
 State-funded mainstream schools in England follow a national curriculum, which sets out the programmes of study and attainment targets for Key Stages 1-4. 
 
 Formal assessments of pupils’ attainment take place throughout their school career, typically but not always at the end of a Key Stage. The table below shows the various assessments by the year group in which pupils usually take them. 
 [TAB 2 HERE]
+
+![benefits.png](https://github.com/Youth-Transitions/resources/blob/main/images/benefits.PNG)
 
 Between 2006 and 2023, the Early Years Foundation Stage Profile (EYFSP) was mandatory at the end of Reception. This was teacher assessed. There were 3 iterations of EYFSP during its lifetime, each with its own system of measurement and each measuring (slightly) different areas of learning.
 
@@ -65,7 +68,7 @@ Typically, school education is divided into three phases: primary (Early Years, 
 The table show below shows the number of open schools by the age range of their pupils as at January 2024.
 
 [TAB3 HERE]
-
+![benefits.png](https://github.com/Youth-Transitions/resources/blob/main/images/benefits.PNG)
 
 There are far more primary phase schools than secondary phases schools: this is because secondary schools tend to be much larger than primary schools. 
 Most primary schools cover all year groups from Reception to Year 6, but a significant minority only include younger primary pupils (infant schools) or older primary pupils (junior schools). 
