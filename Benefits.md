@@ -4,7 +4,7 @@ The **Benefits** data in LEO relate to periods during which individuals were in 
 
 Within the source data, benefits are categorised according to whether they are 'out-of-work' benefits, that is not paid to individuals in employment. These are shown in the table below.
 
-[benefits.png]
+![benefits.png](https://github.com/Youth-Transitions/resources/blob/main/images/benefits.PNG)
 
 ## Processing
 
