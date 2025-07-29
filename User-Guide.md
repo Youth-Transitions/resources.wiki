@@ -53,4 +53,9 @@ The example scripts provided use local references (within a database) for write 
 
 > This is a stub
 
-- Matching
+- Relying on matching provided by DfE
+- Depends on the data that you've ordered (we've restricted it to columns we tend to work with)
+- Working with source data in views (may have filters applied)
+- Pseudonymisation of schools
+- Imposes our standards and assumptions
+- Assumes basic level of SQL (not necessarily beginner friendly)
