@@ -61,9 +61,10 @@ We assume users have a basic knowledge of SQL.
 
 You may need to edit the scripts slightly to get them to execute. This is because they depend to some extent on which tables and columns you have available to you on your LEO project. We tend to work with a common, fixed core of tables and columns from project to project. Here is an example of the [LEO Severe Variables Workbook] from a previous project of ours which shows which tables and columns we typically work with. 
 
-- Relying on matching provided by DfE
-- Depends on the data that you've ordered (we've restricted it to columns we tend to work with)
-- Working with source data in views (may have filters applied)
-- Pseudonymisation of schools
-- Imposes our standards and assumptions
-- Assumes basic level of SQL (not necessarily beginner friendly)
+In the absence of a common person-level identifier across the source datasets that compose LEO, we have to rely on person-level matching carried out within government. Several person-level identifiers are used in LEO: PupilMatchingRefAnonymous is the primary identifier in National Pupil Database and EduKey is the primary identifier used in DWP/HMRC datasets (employment, earnings, benefits). These identifiers themselves are derived from person-level matching across component datasets using name, date of birth, gender and postcode. Names, postcodes and dates of birth are not available in LEO for analysts to rematch data.
+
+Information on the quality of matching is not provided in LEO. There is scope for records to be over-matched (i.e. records relating to 2 or more different real-world people have been joined together) and under-matched (multiple records that belong to the same real-world person have not been matched). 
+
+Data on schools has been pseudonymised. This means that any additional school-level data you wish to use has to be pseudonymised by the ONS pseudonymisation service (adrcuration@ons.gov.uk).
+
+The scripts implicitly impose our standards and assumptions. We welcome suggestions for improvements.
