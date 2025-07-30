@@ -8,9 +8,9 @@ We have also provided some exemplar [scripts](https://github.com/Youth-Transitio
 
 Examples of projects where we have used this processing include:
 
-- [Post-16 pathways to the labour market for lower attaining learners at Key Stage 4] (https://www.nuffieldfoundation.org/project/post-16-labour-market-lower-attaining-ks4)
+- [Post-16 pathways to the labour market for lower attaining learners at Key Stage 4](https://www.nuffieldfoundation.org/project/post-16-labour-market-lower-attaining-ks4)
 
-- [Keeping young people in learning until the age of 18 – does it work?] (https://ffteducationdatalab.org.uk/wp-content/uploads/2025/07/ipr-report-keeping-young-people-in-learning-until-the-age-of-18.pdf)
+- [Keeping young people in learning until the age of 18 – does it work?](https://ffteducationdatalab.org.uk/wp-content/uploads/2025/07/ipr-report-keeping-young-people-in-learning-until-the-age-of-18.pdf)
 
 ## Prerequisites
 
