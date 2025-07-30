@@ -36,7 +36,7 @@ Largely due to issues of size, source data is provided in a set of SQL Server da
 
 LEO data is provided under [Part 5, Chapter 5, Section 64 of the Digital Economy Act](https://www.legislation.gov.uk/ukpga/2017/30/section/64).
 
-Schools, Colleges, Universities and other corporate bodies cannot be directly identified in LEO. Rather than seeing identifiers such as LAESTAB, URN and UKPRN you will see pseudonymised versions instead. If you wish to ingest additional organisational-level data, you will need to submit it to the LEO pseudonymisation service. This pseudonymisation can take several weeks to be completed.
+Schools, Colleges, Universities and other corporate bodies cannot be directly identified in LEO. Rather than seeing identifiers such as LAESTAB, URN and UKPRN you will see pseudonymised versions instead. If you wish to ingest additional organisational-level data, you will need to submit it to the LEO pseudonymisation service (adrcuration@ons.gov.uk). This can take several weeks to be completed.
 
 Home access to LEO is not permitted, even where an organisation has home access arrangements for other projects in SRS.
 
@@ -64,7 +64,5 @@ You may need to edit the scripts slightly to get them to execute. This is becaus
 In the absence of a common person-level identifier across the source datasets that compose LEO, we have to rely on person-level matching carried out within government. Several person-level identifiers are used in LEO: PupilMatchingRefAnonymous is the primary identifier in National Pupil Database and EduKey is the primary identifier used in DWP/HMRC datasets (employment, earnings, benefits). These identifiers themselves are derived from person-level matching across component datasets using name, date of birth, gender and postcode. Names, postcodes and dates of birth are not available in LEO for analysts to rematch data.
 
 Information on the quality of matching is not provided in LEO. There is scope for records to be over-matched (i.e. records relating to 2 or more different real-world people have been joined together) and under-matched (multiple records that belong to the same real-world person have not been matched). 
-
-Data on schools has been pseudonymised. This means that any additional school-level data you wish to use has to be pseudonymised by the ONS pseudonymisation service (adrcuration@ons.gov.uk).
 
 The scripts implicitly impose our standards and assumptions. We welcome suggestions for improvements.
