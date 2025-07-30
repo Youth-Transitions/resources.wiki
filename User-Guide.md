@@ -6,6 +6,12 @@ In this guide, we will provide an overview of process of gaining access to this 
 
 We have also provided some exemplar [scripts](https://github.com/Youth-Transitions/resources/tree/main/scripts), which you could even ingest into the SRS environment for your own LEO projects.
 
+Examples of projects where we have used this processing include:
+
+- [Post-16 pathways to the labour market for lower attaining learners at Key Stage 4] (https://www.nuffieldfoundation.org/project/post-16-labour-market-lower-attaining-ks4)
+
+- [Keeping young people in learning until the age of 18 – does it work?] (https://ffteducationdatalab.org.uk/wp-content/uploads/2025/07/ipr-report-keeping-young-people-in-learning-until-the-age-of-18.pdf)
+
 ## Prerequisites
 
 To apply to use LEO, or to work on a LEO project led by someone else, you must [become an ONS accredited researcher](https://www.ons.gov.uk/aboutus/whatwedo/statistics/requestingstatistics/secureresearchservice/becomeanaccreditedresearcher).
@@ -51,7 +57,9 @@ The example scripts provided use local references (within a database) for write 
 
 ## Limitations
 
-> This is a stub
+We assume users have a basic knowledge of SQL.
+
+You may need to edit the scripts slightly to get them to execute. This is because they depend to some extent on which tables and columns you have available to you on your LEO project. We tend to work with a common, fixed core of tables and columns from project to project. Here is an example of the [LEO Severe Variables Workbook] from a previous project of ours which shows which tables and columns we typically work with. 
 
 - Relying on matching provided by DfE
 - Depends on the data that you've ordered (we've restricted it to columns we tend to work with)
