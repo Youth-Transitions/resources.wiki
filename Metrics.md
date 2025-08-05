@@ -35,4 +35,4 @@ To complete this process successfully, the source data relating to those metrics
 - [Benefits](https://github.com/Youth-Transitions/resources/wiki/Benefits)
   - the [fft.benefits](https://github.com/Youth-Transitions/resources/blob/main/scripts/fft.benefits.sql) table
 - Determining a [Cohort](https://github.com/Youth-Transitions/resources/wiki/Cohort)
-  - the [fft.benefits](https://github.com/Youth-Transitions/resources/blob/main/scripts/fft.cohort.sql) table
+  - the [fft.cohort](https://github.com/Youth-Transitions/resources/blob/main/scripts/fft.cohort.sql) table
