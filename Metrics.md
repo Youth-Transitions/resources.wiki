@@ -1,4 +1,22 @@
-We calculate a set of measures for individuals from age 16 that summarise their education and labour market participation.
+We calculate a set of measures for individuals from age 16 that summarise their education and labour market participation from age 16 (the year after compulsory schooling ends) upwards. You can define how many subsequent years to calculate metrics for at the start of the script.
+
+The measures we calculate include:
+
+- Days enrolled at school (based on School Census)
+- Days enrolled in further education (based on ILR)
+- Days enrolled in higher education (based on HESA)
+- Days in employment (based on employment data)
+- Days on out-of-work benefits (based on benefits data)
+- Days in receipt of other (not out-of-work) benefits
+- Days in education (based on NCCIS)
+- Days in training, including apprenticeships (based on NCCIS)
+- Days in employment (based on NCCIS)
+- Days in self-employment (based on NCCIS)
+- Days in custody (based on NCCIS)
+- Days not in education employment and training (NEET) but active in the labour market (based on NCCIS)
+- Days not in education employment and training (NEET) and inactive in the labour market (based on NCCIS)
+
+## Processing
 
 In the [fft.metrics.sql](https://github.com/Youth-Transitions/resources/blob/main/scripts/fft.metrics.sql) script, we calculate both annual and monthly metrics, output into tables *fft.metrics* and *fft.metrics_monthly* respectively. Annual metrics are calculated on the basis of both academic and tax years.
 
@@ -16,4 +34,5 @@ To complete this process successfully, the source data relating to those metrics
   - the [fft.earnings](https://github.com/Youth-Transitions/resources/blob/main/scripts/fft.earnings.sql) table
 - [Benefits](https://github.com/Youth-Transitions/resources/wiki/Benefits)
   - the [fft.benefits](https://github.com/Youth-Transitions/resources/blob/main/scripts/fft.benefits.sql) table
-
+- Determining a [Cohort](https://github.com/Youth-Transitions/resources/wiki/Cohort)
+  - the [fft.benefits](https://github.com/Youth-Transitions/resources/blob/main/scripts/fft.cohort.sql) table
