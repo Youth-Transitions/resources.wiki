@@ -17,7 +17,6 @@
   - [Benefits](https://github.com/Youth-Transitions/resources/wiki/Benefits) data
   - [YPMAD](https://github.com/Youth-Transitions/resources/wiki/YPMAD) data
 - derived datasets
-  - [Activity](https://github.com/Youth-Transitions/resources/wiki/Activity)
   - [Cohort](https://github.com/Youth-Transitions/resources/wiki/Cohort)
   - [Metrics](https://github.com/Youth-Transitions/resources/wiki/Metrics)
   - [Pathways](https://github.com/Youth-Transitions/resources/wiki/Pathways)
