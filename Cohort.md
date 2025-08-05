@@ -2,6 +2,10 @@ The Cohort table includes the identifiers of the individuals for which you wish 
 
 The example script we have provided is based on individuals found in School Census. However, there are other approaches to defining the study cohort. In other projects we have used end of Key Stage 4 data from National Pupil Database, for example.
 
-Processing
+## Processing
 
-Depends on School Census
+The example script depends on having run:
+
+- [School Census](https://github.com/Youth-Transitions/resources/wiki/School-Census)
+  - create the [fft.census_details](https://github.com/Youth-Transitions/resources/blob/main/scripts/fft.census_details.sql) table
+    - post-load processing, to calculate best guess entry and leaving dates in the [fft.census_dates](https://github.com/Youth-Transitions/resources/blob/main/scripts/fft.census_dates.sql) table
