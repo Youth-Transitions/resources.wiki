@@ -4,7 +4,7 @@ The Longitudinal Education Outcomes (LEO) dataset is a data product created by t
 
 In this guide, we will provide an overview of process of gaining access to this dataset and some handy tips on working with it.
 
-We have also provided some exemplar [scripts](https://github.com/Youth-Transitions/resources/tree/main/scripts), which you could even ingest into the SRS environment for your own LEO projects.
+We have also provided some exemplar [scripts](https://github.com/Youth-Transitions/resources/tree/main/scripts), which you could even ingest into the SRS environment for your own LEO projects. These scripts cover the processing of all the component datasets which relate to the post-16 activities and transitions of young people.
 
 Examples of projects where we have used this processing include:
 
