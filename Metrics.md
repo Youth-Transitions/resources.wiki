@@ -1,4 +1,8 @@
-We calculate a set of measures for individuals from age 16 that summarise their education and labour market participation from age 16 (the year after compulsory schooling ends) upwards. You can define how many subsequent years to calculate metrics for at the start of the script.
+We calculate a set of measures (metrics) for individuals from age 16 that summarise their education and labour market participation from age 16 (the year after compulsory schooling ends) upwards. 
+
+In the [fft.metrics.sql](https://github.com/Youth-Transitions/resources/blob/main/scripts/fft.metrics.sql) script we calculate both annual and monthly measures. The output tables are *fft.metrics* and *fft.metrics_monthly* respectively. Annual metrics are calculated on the basis of both academic and tax years.
+
+You can define the number of months for which to calculate monthly metrics for at the start of the script. The version provided sets this value at 24 (in other words, the two years following the year in which individuals turn 16).
 
 The measures we calculate include:
 
@@ -17,8 +21,6 @@ The measures we calculate include:
 - Days not in education employment and training (NEET) and inactive in the labour market (based on NCCIS)
 
 ## Processing
-
-In the [fft.metrics.sql](https://github.com/Youth-Transitions/resources/blob/main/scripts/fft.metrics.sql) script, we calculate both annual and monthly metrics, output into tables *fft.metrics* and *fft.metrics_monthly* respectively. Annual metrics are calculated on the basis of both academic and tax years.
 
 To complete this process successfully, the source data relating to those metrics of interest must have been processed first. Any data not in the form created by the related example script will not be included in the metrics (but the non-existence of a source will not cause the fft.metrics.sql script to fail). Metrics maximally depends on:
 
