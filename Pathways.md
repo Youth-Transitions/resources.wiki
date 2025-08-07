@@ -2,7 +2,7 @@ In [Post-16 pathways to employment for lower attaining pupils](https://www.nuffi
 
 This included, inter alia, defining "learning pathways" for young people enrolled in further education establishments (for example, colleges). These are broad "programmes of study" derived from the learning aims (qualifications) they were observed to be studying.
 
-The [fft.pathways.sql](https://github.com/Youth-Transitions/resources/blob/tree/main/scripts/fft.pathways.sql) script derived a number of variables, including *type\_id*, which is the learning pathway that we used. The values it produces are (in decreasing priority):
+The [fft.pathways.sql](https://github.com/Youth-Transitions/resources/blob/main/scripts/fft.pathways.sql) script derived a number of variables, including *type\_id*, which is the learning pathway that we used. The values it produces are (in decreasing priority):
 <TABLE>
 <TR><TD>1</TD><TD>Level 4 or above</TD></TR>
 <TR><TD>11</TD><TD>Advanced (Level 3) apprenticeship</TD></TR>
