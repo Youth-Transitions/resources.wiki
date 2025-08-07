@@ -36,5 +36,7 @@ To complete this process successfully, the source data relating to those metrics
   - the [fft.earnings](https://github.com/Youth-Transitions/resources/blob/main/scripts/fft.earnings.sql) table
 - [Benefits](https://github.com/Youth-Transitions/resources/wiki/Benefits)
   - the [fft.benefits](https://github.com/Youth-Transitions/resources/blob/main/scripts/fft.benefits.sql) table
+- [NCCIS](https://github.com/Youth-Transitions/resources/wiki/NCCIS)
+  - the [fft.nccis](https://github.com/Youth-Transitions/resources/blob/main/scripts/fft.nccis_spells.sql) table
 - Determining a [Cohort](https://github.com/Youth-Transitions/resources/wiki/Cohort)
   - the [fft.cohort](https://github.com/Youth-Transitions/resources/blob/main/scripts/fft.cohort.sql) table
