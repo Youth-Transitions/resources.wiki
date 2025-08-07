@@ -36,3 +36,5 @@ We also collapse the detailed activity codes provided in NCCIS into a classifica
 - self-employed
 
 In some cases an individual may have multiple activities recorded for the same month (e.g. when data is supplied by two different local authorities). In these cases, if the same broad activity (from the list above) is recorded then we include that activity. However, when different activities are recorded we ignore those records. We make an exception in the case of custody where we assume an individual to be in custody if at least one record indicates this.
+
+Some individuals may have gaps in their NCCIS activity history. In such cases, an "unknown" activity code may be present, or an individual may be structurally missing for a period, or an individual may have conflicting activities recorded. Where this occurs, we impute a random date within this gap to use as start and end dates for the activities on either side of the gap. 
